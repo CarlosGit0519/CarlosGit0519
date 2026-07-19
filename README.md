@@ -31,10 +31,23 @@ tests, CI, and interactive API documentation.
 Authentication API built with Node.js, TypeScript, Express, MongoDB, JWT,
 refresh tokens, Swagger, tests, Docker, and GitHub Actions.
 
+### [Booking System](https://github.com/CarlosGit0519/booking-system)
+
+Service booking REST API with user roles, staff schedules, service management,
+booking conflict prevention, PostgreSQL, Prisma, Docker, Swagger, automated
+tests, and continuous integration.
+
+### [E-commerce API](https://github.com/CarlosGit0519/ecommerce-api)
+
+E-commerce REST API for catalog, cart, checkout, and order management. It
+includes JWT authentication, administrative product and category management,
+stock validation, PostgreSQL, Prisma, Docker, Swagger, automated tests, and CI.
+
 ## Current goal
 
-Build production-minded backend projects, improve my engineering practices,
-and prepare for my first professional software development opportunity.
+Build secure, production-minded backend systems, improve my engineering
+practices, and prepare for my first professional software development
+opportunity.
 
 ---
 
