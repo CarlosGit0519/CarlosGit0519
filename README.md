@@ -1,5 +1,7 @@
 # Hi, I'm Carlos 👋
 
+![Carlos Mendes — Backend Software Developer](./assets/profile-cover.png)
+
 Backend-focused Software Developer building secure, documented, and
 well-structured web APIs.
 
