@@ -17,6 +17,13 @@ continuous integration.
 
 ## Featured projects
 
+### [Personal Portfolio](https://github.com/CarlosGit0519/portfolio)
+
+React and TypeScript portfolio website presenting my backend-focused work,
+technical stack, and contact links.
+
+- [Visit the live portfolio](https://portfolio-lovat-three-40.vercel.app/)
+
 ### [Inventory API](https://github.com/CarlosGit0519/inventory-api)
 
 Inventory management REST API with JWT authentication, PostgreSQL, Prisma,
